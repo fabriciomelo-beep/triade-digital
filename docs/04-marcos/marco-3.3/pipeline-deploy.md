@@ -1,7 +1,7 @@
 # Pipeline de CI e preparação para deploy
 
 **Revisado em:** 16/12/2026  
-**Status:** workflow local de CI e build de imagem existem; publicação automática em staging/preview e produção não está configurada.
+**Status:** CI publicado no fork e execução #2 aprovada; publicação automática em staging/preview e produção não está configurada.
 
 ## 1. Arquitetura local com Docker
 
@@ -33,7 +33,7 @@ Aplicação local: `http://localhost:8080`. As migrations são executadas explic
 
 ## 2. Integração contínua configurada
 
-O arquivo de workflow [`.github/workflows/ci.yml`](../../../.github/workflows/ci.yml), presente no workspace local, é configurado para `push` e `pull_request` e executa:
+O workflow [`.github/workflows/ci.yml`](../../../.github/workflows/ci.yml) está publicado na branch `dev` do fork e é acionado por `push` e `pull_request`. A [execução GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065), no commit [`3ee93dc`](https://github.com/fabriciomelo-beep/triade-digital/commit/3ee93dc4e5a66d77b9fc13081ab84db1f478c3cf), terminou com sucesso e executou:
 
 1. Configuração de PHP 8.2, SQLite e Node.js 22.
 2. Instalação de dependências PHP e JavaScript.
@@ -42,7 +42,9 @@ O arquivo de workflow [`.github/workflows/ci.yml`](../../../.github/workflows/ci
 5. Build dos assets com `npm run build`.
 6. Build da imagem com `docker build`.
 
-Os testes usam SQLite, conforme configuração da suíte, e não dependem das credenciais do MySQL local. O workflow valida integração e build, mas não publica a imagem nem executa migrations ou deploy remoto. Na consulta do repositório público `nettopb/triade-digital` em 16/12/2026, a branch `dev` não contém esse arquivo, não há workflows cadastrados e não foi possível localizar uma execução remota. Portanto, o arquivo local não deve ser apresentado como CI publicado ou pipeline ativo no GitHub informado.
+Os testes usam SQLite em memória e não dependem das credenciais do MySQL local. O workflow valida integração e build da imagem, mas não publica a imagem, não executa migrations nem faz deploy remoto. O repositório original [`nettopb/triade-digital`](https://github.com/nettopb/triade-digital) permanece sem esse workflow; a execução verde refere-se somente ao fork `fabriciomelo-beep/triade-digital`.
+
+A primeira execução (#1) falhou no build Docker porque o arquivo de configuração do Scribe referenciava um pacote instalado somente em desenvolvimento. A configuração foi corrigida no commit `3ee93dc`; a execução #2 acima passou em todas as etapas.
 
 ## 3. Lacuna em relação ao entregável “pipeline de deploy”
 
@@ -62,4 +64,4 @@ Esses dados não estão disponíveis no projeto e não foram simulados. A config
 - [Checklist de entrega](./checklist-entrega.md)
 - Para testar localmente: `docker compose config`, `php artisan test`, `npm run build` e `docker build --tag triade-digital:ci .`
 
-Não há captura de uma execução do GitHub Actions arquivada nesta pasta. O workflow local e os comandos acima são as referências reproduzíveis disponíveis; não comprovam execução no repositório remoto. Não foram criados segredos, serviços, ambientes ou URLs fictícios.
+A [execução CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) é a evidência remota de integração contínua arquivada. Não comprova deploy, URL pública ou ambiente de produção. Não foram criados segredos, serviços, ambientes ou URLs fictícios.

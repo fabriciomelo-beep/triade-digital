@@ -37,4 +37,4 @@ O comando `php artisan migrate:status` foi executado em 16/12/2026; as 9 migrati
 - Evidência do Kanban referente ao CRUD, banco e documentação.
 - Pull requests ou commits do marco, se disponíveis.
 
-O branch público `dev` conferido em 16/12/2026 não contém a aplicação local, não apresenta Pull Requests nem workflow de CI. Os 71 commits retornados são atribuídos à conta `nettopb`; não há evidência suficiente para associá-los aos três integrantes ou calcular contribuições. Os materiais externos não foram inventados nem simulados neste documento.
+O código local foi publicado na branch `dev` do fork público [`fabriciomelo-beep/triade-digital`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev), preservando o histórico do original. A execução [GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) passou. O repositório original [`nettopb/triade-digital`](https://github.com/nettopb/triade-digital/tree/dev) continua no commit `547c208d88d94c5fe6fe413c957cc18d86f5f551` sem a aplicação. Ainda faltam Burndown/Kanban e evidências válidas das contribuições individuais; métricas ou atividades não foram inventadas.

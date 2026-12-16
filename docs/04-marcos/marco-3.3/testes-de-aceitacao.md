@@ -5,7 +5,7 @@
 
 ## Origem dos critérios
 
-Os critérios não estão limitados aos testes de chamada e alerta. A referência publicada na branch `dev` é [docs/requisitos-iniciais.md](https://github.com/nettopb/triade-digital/blob/dev/docs/requisitos-iniciais.md), que registra CA01–CA12; as histórias estão em [docs/historias-usuario-sprints.md](https://github.com/nettopb/triade-digital/blob/dev/docs/historias-usuario-sprints.md). A matriz abaixo compara esses critérios com o comportamento e os testes encontrados no workspace local. A branch pública conferida em 16/12/2026 não contém esse código local.
+Os critérios não estão limitados aos testes de chamada e alerta. A referência oficial do planejamento no repositório original é [docs/requisitos-iniciais.md](https://github.com/nettopb/triade-digital/blob/dev/docs/requisitos-iniciais.md), que registra CA01–CA12; as histórias estão em [docs/historias-usuario-sprints.md](https://github.com/nettopb/triade-digital/blob/dev/docs/historias-usuario-sprints.md). A matriz compara esses critérios com o código agora publicado no [fork `fabriciomelo-beep/triade-digital`, branch `dev`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev). O repositório original continua no planejamento, sem a aplicação local.
 
 Legenda:
 
@@ -51,4 +51,4 @@ As execuções acima foram realizadas no workspace local. A seleção de chamada
 
 ## Conclusão e evidências pendentes
 
-O relatório documenta os resultados reais disponíveis, mas não deve ser interpretado como aprovação integral do Marco 3.3. Antes do aceite, resolver ou aprovar formalmente as divergências CA02, CA04, CA08, CA09, CA11 e CA12; completar a cobertura CA05–CA07/CA10; anexar o resultado final e obter validação do PO/docente. O PDF original não foi localizado; os critérios de referência usados são a versão Markdown publicada no link acima.
+O relatório documenta os resultados reais disponíveis, mas não deve ser interpretado como aprovação integral do Marco 3.3. A execução [CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) passou no fork; isso não substitui aceite funcional. Antes do aceite, resolver ou aprovar formalmente as divergências CA02, CA04, CA08, CA09, CA11 e CA12; completar a cobertura CA05–CA07/CA10; anexar o resultado final e obter validação do PO/docente. O PDF original de requisitos não foi localizado; a referência é a versão Markdown publicada no repositório original.

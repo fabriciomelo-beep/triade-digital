@@ -2,7 +2,7 @@
 
 **Revisão:** 16/12/2026  
 **Prazo de entrega:** 17/03/2027, às 19h  
-**Estado:** documentação técnica local preparada; publicação em produção e demonstração gravada ainda pendentes.
+**Estado:** aplicação/documentação publicadas no fork e CI aprovado; deploy em produção e demonstração gravada ainda pendentes.
 
 ## 1. Resumo executivo
 
@@ -91,8 +91,8 @@ Os resultados direcionados fazem parte da suíte completa e não devem ser somad
 
 - URL de produção, provedor de nuvem e deploy remoto não configurados.
 - Demonstração de 3–5 minutos ainda precisa ser gravada e publicada.
-- Pipeline automático de deploy staging/preview não configurado; o workflow local executa CI/build e não foi localizado na branch pública.
-- A branch `dev` conferida em 16/12/2026 não contém a aplicação Laravel nem esta documentação; o histórico remoto retornou 71 commits de `nettopb`, nenhum Pull Request e nenhum workflow. Os resultados neste relatório são do workspace local.
+- Pipeline automático de deploy staging/preview não configurado. A execução [GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) aprovou testes e builds, mas não faz deploy.
+- A aplicação e esta documentação estão no fork público [`fabriciomelo-beep/triade-digital`, branch `dev`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev), três commits à frente do repositório original. O original `nettopb/triade-digital` permanece no planejamento; o fork não tem Pull Requests.
 - Métricas do planejamento da sprint (itens planejados/concluídos, Burndown/Kanban e evidências de commits/PRs por integrante) não estão arquivadas; obter os dados reais da equipe.
 - A matriz oficial CA01–CA12 tem lacunas e desvios documentados em [testes de aceitação](../marco-3.3/testes-de-aceitacao.md); não tratar a aprovação da suíte como aceite de todos os requisitos.
 - Pipeline remoto precisa de provedor, segredos e etapa de publicação.

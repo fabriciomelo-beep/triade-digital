@@ -27,18 +27,19 @@ Legenda: **[x]** implementado e coberto por teste localizado; **[~]** parcial, d
 - [x] Matriz de critérios oficiais CA01–CA12 e referências de testes em [testes de aceitação](./testes-de-aceitacao.md).
 - [x] Seleção de chamada/alertas executada em 16/12/2026: 9 testes aprovados, 60 assertions.
 - [x] Suíte completa executada em 16/12/2026: 66 testes aprovados, 611 assertions.
-- [ ] Aprovação formal do PO/docente e evidência da execução final ainda não foram arquivadas.
+- [x] Execução remota de CI arquivada: [GitHub Actions #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065), concluída com sucesso.
+- [ ] Aprovação formal do PO/docente ainda não foi arquivada.
 
 ## Pipeline
 
-- [x] Existe workflow local de CI para testes, build dos assets e build Docker em `push`/`pull_request`.
+- [x] Workflow de CI publicado no fork; [execução #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) aprovou testes, assets e imagem Docker em `push`.
 - [x] Docker Compose documentado para execução local; migrations são executadas explicitamente.
 - [ ] Configurar pipeline automático de publicação em staging/preview.
 - [ ] Definir provedor, domínio, segredos, migrations, smoke test e rollback.
-- [ ] Registrar execução remota real do pipeline.
+- [x] Registrar execução remota real de CI (link acima); isso não comprova deploy.
 
 ## Situação da entrega
 
-O workspace local possui módulos integrados e testes reproduzíveis, mas a entrega acadêmica **não está completa**: há desvios e lacunas de aceite, não existe deploy staging/preview e as métricas/evidências colaborativas estão pendentes. A branch pública `dev` conferida em 16/12/2026 não contém este código nem workflows; o workflow local não é evidência de execução remota.
+O fork público contém a aplicação e o workflow; a execução CI #2 está verde. A entrega acadêmica **não está completa**: há desvios e lacunas de aceite, não existe deploy staging/preview e as métricas/evidências colaborativas estão pendentes. O CI comprova testes e builds, não publicação remota.
 
 Consulte [relatório da sprint](./relatorio-sprint-3.3.md), [matriz de aceitação](./testes-de-aceitacao.md) e [pipeline de CI e preparação para deploy](./pipeline-deploy.md).

@@ -6,7 +6,7 @@
 | Entrega prevista | 17/02/2027, às 19h |
 | Escopo | Aplicação integrada, regras avançadas, pipeline e testes de aceitação |
 | Revisão documental | 16/12/2026 |
-| Situação | Regras e fluxos principais integrados; deploy remoto ainda pendente. |
+| Situação | Código publicado no fork e CI remoto aprovado; deploy staging/preview ainda pendente. |
 
 ## 1. Resumo
 
@@ -52,6 +52,10 @@ Na mesma revisão, a suíte completa passou com **66 testes e 611 assertions**. 
 
 Os resultados podem ser repetidos com os comandos indicados em [testes de aceitação](./testes-de-aceitacao.md). As métricas são fotografias do workspace local em 16/12/2026, não resultados retroativos da sprint.
 
+### Evidência remota de integração contínua
+
+A execução [GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065), no commit [`3ee93dc`](https://github.com/fabriciomelo-beep/triade-digital/commit/3ee93dc4e5a66d77b9fc13081ab84db1f478c3cf) da branch `dev` do fork, terminou com sucesso. Os passos de testes, build Vite e build da imagem Docker passaram. Esta é evidência de **CI e build**, não de publicação ou deploy em staging/produção.
+
 ## 6. Divergências frente aos critérios oficiais
 
 O documento de requisitos da branch `dev` define CA01–CA12. A comparação detalhada está na [matriz de aceitação](./testes-de-aceitacao.md). As lacunas de maior impacto são:
@@ -65,9 +69,9 @@ O documento de requisitos da branch `dev` define CA01–CA12. A comparação det
 
 ## 7. Pendências para concluir a entrega
 
-- Configurar um pipeline de publicação remota após definir o provedor e o ambiente.
-- Publicar o código local e o workflow na branch oficial e registrar uma execução real.
-- Anexar o link/captura do Kanban e a execução do workflow se a instituição exigir evidência visual.
+- Definir o provedor e configurar um pipeline de publicação remota em staging/preview; CI verde não atende ao requisito de deploy.
+- Confirmar com a instituição se o fork é o repositório de submissão; se for exigido o original, abrir PR somente após aprovação da equipe.
+- Anexar o link/captura do Kanban e os registros reais da sprint se a instituição exigir evidência visual.
 - Validar formalmente com PO/docente as lacunas CA02, CA04, CA08, CA09, CA11 e CA12.
 
 Consulte o [checklist de entrega](./checklist-entrega.md) para o estado por requisito.

@@ -8,21 +8,23 @@
 | Pasta local | Marco acadêmico | Prazo | Situação verificável |
 |---|---|---|---|
 | `marco-3.1` | Marco 1 | 02/12/2026, 19h | A equipe informa que foi entregue. O README desta pasta registra os materiais localizados, mas não contém um pacote completo de evidências nem aprovação docente. |
-| `marco-3.2` | Marco 2 | 13/01/2027, 19h | O workspace local contém CRUD, migrations, API Scribe/OpenAPI e testes. Faltam o Burndown/Kanban da sprint e evidências reais de commits/PRs de todos os integrantes. O código local não está na branch pública `dev`. |
-| `marco-3.3` | Marco 3 | 17/02/2027, 19h | Há módulos integrados e CI local, mas existem desvios nos critérios de aceite, não há pipeline de deploy staging/preview e o branch público ainda não contém o código local. |
-| `marco-3.4` | Marco 4 | 17/03/2027, 19h | README local e manuais estão preparados. URL de produção, pitch gravado/publicado e registros individuais confirmados continuam pendentes. |
+| `marco-3.2` | Marco 2 | 13/01/2027, 19h | CRUD, migrations, API Scribe/OpenAPI e testes estão publicados no fork público. Faltam Burndown/Kanban com dados reais e evidências válidas de contribuição de todos os integrantes. |
+| `marco-3.3` | Marco 3 | 17/02/2027, 19h | Código e CI estão publicados; a execução [Actions #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) passou. Permanecem pendentes o deploy staging/preview e lacunas de aceite documentadas. |
+| `marco-3.4` | Marco 4 | 17/03/2027, 19h | README e manuais estão no fork. URL de produção, pitch gravado/publicado e registros individuais confirmados continuam pendentes. |
 
 **Atenção à numeração:** as pastas `marco-3.2`, `marco-3.3` e `marco-3.4` usam a numeração interna recebida para esta organização. No cronograma acadêmico publicado no GitHub, os mesmos prazos/entregas aparecem como Marcos 2, 3 e 4, respectivamente.
 
-## Evidência do repositório informado
+## Evidência dos repositórios
 
-Conferência da branch [`dev`](https://github.com/nettopb/triade-digital/tree/dev) em 16/12/2026:
+O repositório original [`nettopb/triade-digital`](https://github.com/nettopb/triade-digital/tree/dev) permanece na revisão de planejamento observada em 16/12/2026:
 
 - HEAD observado: [`547c208d88d94c5fe6fe413c957cc18d86f5f551`](https://github.com/nettopb/triade-digital/commit/547c208d88d94c5fe6fe413c957cc18d86f5f551).
-- A branch contém documentação de planejamento do Marco 1; não contém a aplicação Laravel nem esta pasta `docs/04-marcos`.
-- A listagem retornou 71 commits, todos atribuídos à conta `nettopb`; não há Pull Requests, workflows do GitHub Actions ou evidência publicada de contribuições dos três integrantes.
+- A branch original contém documentos de planejamento; não contém a aplicação Laravel nem esta pasta `docs/04-marcos`.
+- O histórico original tinha 71 commits atribuídos a `nettopb`; esse dado não comprova contribuições dos três integrantes.
 - Há quatro issues abertas, todas referentes ao Marco 1. Isso não comprova o Burndown ou a execução dos Marcos 2–4.
-- O README remoto afirma que a implementação do código começará no Marco 2. Portanto, os resultados de testes e builds deste pacote são do workspace local e não podem ser atribuídos à branch remota.
+- O README original afirma que a implementação começará no Marco 2.
+
+A aplicação local e os documentos foram publicados no fork público [`fabriciomelo-beep/triade-digital`, branch `dev`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev), preservando o histórico original. O branch está três commits à frente de `upstream/dev`. A execução [GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) terminou com sucesso para o commit [`3ee93dc`](https://github.com/fabriciomelo-beep/triade-digital/commit/3ee93dc4e5a66d77b9fc13081ab84db1f478c3cf). O workflow valida testes e builds; **não executa deploy**. O fork ainda não tem Pull Requests.
 
 Fontes oficiais: [README remoto](https://github.com/nettopb/triade-digital/blob/dev/README.md), [cronograma](https://github.com/nettopb/triade-digital/blob/dev/docs/cronograma-encontros.md), [histórias e sprints](https://github.com/nettopb/triade-digital/blob/dev/docs/historias-usuario-sprints.md) e [requisitos/critério de aceite](https://github.com/nettopb/triade-digital/blob/dev/docs/requisitos-iniciais.md).
 
@@ -40,7 +42,7 @@ A entrega é tratada como concluída conforme a orientação da equipe; a pasta 
 - [Documentação da API](./marco-3.2/documentacao-api.md) · [PDF](./marco-3.2/documentacao-api.pdf)
 - [Validação do CRUD e testes](./marco-3.2/validacao-crud-testes.md) · [PDF](./marco-3.2/validacao-crud-testes.pdf)
 
-Resultado reproduzido em 16/12/2026: suíte completa **66 testes/611 assertions**, API **13/75**. O critério acadêmico de Burndown/Kanban e evidências de commits/PRs de todos os membros permanece pendente.
+Resultado reproduzido em 16/12/2026: suíte completa **66 testes/611 assertions**, API **13/75**. O critério acadêmico de Burndown/Kanban e evidências válidas de contribuição de todos os membros permanece pendente.
 
 ## Marco 3.3 — integração, regras, deploy e aceitação
 
@@ -49,7 +51,7 @@ Resultado reproduzido em 16/12/2026: suíte completa **66 testes/611 assertions*
 - [Pipeline de CI e preparação para deploy](./marco-3.3/pipeline-deploy.md) · [PDF](./marco-3.3/pipeline-deploy.pdf)
 - [Testes de aceitação e matriz CA01–CA12](./marco-3.3/testes-de-aceitacao.md) · [PDF](./marco-3.3/testes-de-aceitacao.pdf)
 
-Resultado reproduzido em 16/12/2026: seleção chamada/alertas **9 testes/60 assertions**. O workflow local faz CI e build de imagem, não deploy. As lacunas de aceite estão discriminadas na matriz.
+Resultado reproduzido em 16/12/2026: seleção chamada/alertas **9 testes/60 assertions**. O workflow publicado no fork concluiu testes, build de assets e imagem Docker com sucesso na [execução #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065). Isso é CI, não deploy. As lacunas de aceite estão discriminadas na matriz.
 
 ## Marco 3.4 — produção, pitch e documentação final
 

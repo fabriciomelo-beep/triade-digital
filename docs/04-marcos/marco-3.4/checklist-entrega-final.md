@@ -34,11 +34,12 @@
 - [ ] Cada integrante confirmar horas, atividades, evidências e assinaturas no [modelo de contribuições](./contribuicoes-equipe.md).
 - [ ] Executar smoke tests no ambiente publicado e guardar a evidência.
 - [ ] Completar/validar as lacunas dos critérios CA01–CA12 listadas em [testes de aceitação](../marco-3.3/testes-de-aceitacao.md).
-- [ ] Publicar no branch oficial o código e a documentação atualmente existentes apenas no workspace local.
+- [x] Publicar aplicação e documentação no fork público [branch `dev`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev); a execução [CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) passou.
+- [ ] Confirmar com a instituição se o fork é o destino oficial da submissão; se for exigido o repositório original, abrir PR após aprovação da equipe.
 - [ ] Obter Burndown/Kanban e contribuições/horas individuais reais, validadas pelos três integrantes.
 
 ## Estado do deploy
 
-O workspace local possui Docker Compose e um arquivo de CI para testes/build, mas a consulta de 16/12/2026 mostrou que a branch pública `dev` não contém a aplicação nem workflows do Actions. O workflow local não publica em nuvem; não há provedor, segredos de deploy ou URL de produção configurados. Portanto, publicação remota e validação de produção permanecem pendentes.
+O código está publicado no fork e o CI remoto passou, mas a execução não publica em nuvem. O repositório original continua sem a aplicação local. Não há provedor, ambiente, segredos de deploy ou URL de produção configurados; publicação e validação de produção permanecem pendentes.
 
 Os campos externos dependem de decisões e dados reais da equipe; não foram preenchidos com valores fictícios.
