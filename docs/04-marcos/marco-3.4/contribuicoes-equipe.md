@@ -4,7 +4,7 @@
 
 O grupo informado no [planejamento original](https://github.com/nettopb/triade-digital/blob/dev/README.md) é **Paulo Bezerra Netto, Fabrício Melo e Hailton**. A conta `nettopb` aparece como autora dos 71 commits do repositório original em 16/12/2026; isso não comprova as atividades dos três integrantes.
 
-O fork público [`fabriciomelo-beep/triade-digital`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev) está três commits à frente do original. A execução [CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) passou. A listagem de Pull Requests do fork está vazia. A atribuição GitHub dos commits iniciais do fork não está consistente com `fabriciomelo-beep` (um foi vinculado a outra conta e outro não ficou associado); apenas o commit mais recente aparece ligado ao usuário do fork. Corrigir autoria já publicada exige decisão explícita da equipe e reescrita do histórico; até lá, esses commits não comprovam contribuições individuais. Não inferir horas a partir de commits.
+O fork público [`fabriciomelo-beep/triade-digital`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev) está à frente do original. A execução [CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) passou. A listagem de Pull Requests do fork está vazia. A atribuição GitHub dos commits iniciais do fork não está consistente com `fabriciomelo-beep` (um foi vinculado a outra conta e outro não ficou associado); os commits posteriores aparecem ligados ao usuário do fork. Corrigir autoria já publicada exige decisão explícita da equipe e reescrita do histórico; até lá, esses commits não comprovam contribuições individuais. Não inferir horas a partir de commits.
 
 ## Dados gerais
 

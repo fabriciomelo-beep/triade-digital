@@ -12,7 +12,7 @@
 
 ## Evidência do repositório
 
-O repositório original [`nettopb/triade-digital`](https://github.com/nettopb/triade-digital/tree/dev) permanece no commit `547c208d88d94c5fe6fe413c957cc18d86f5f551`, com planejamento e sem a aplicação. O código e os documentos estão publicados no fork [`fabriciomelo-beep/triade-digital`, branch `dev`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev), três commits à frente do upstream. A [execução CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) terminou com sucesso; ela valida testes/build, não deploy. O fork não tem Pull Requests.
+O repositório original [`nettopb/triade-digital`](https://github.com/nettopb/triade-digital/tree/dev) permanece no commit `547c208d88d94c5fe6fe413c957cc18d86f5f551`, com planejamento e sem a aplicação. O código e os documentos estão publicados no fork [`fabriciomelo-beep/triade-digital`, branch `dev`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev), à frente do upstream. A [execução CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) terminou com sucesso; ela valida testes/build, não deploy. O fork não tem Pull Requests.
 
 ## Validações reproduzidas no workspace local
 

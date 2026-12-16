@@ -92,7 +92,7 @@ Os resultados direcionados fazem parte da suíte completa e não devem ser somad
 - URL de produção, provedor de nuvem e deploy remoto não configurados.
 - Demonstração de 3–5 minutos ainda precisa ser gravada e publicada.
 - Pipeline automático de deploy staging/preview não configurado. A execução [GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) aprovou testes e builds, mas não faz deploy.
-- A aplicação e esta documentação estão no fork público [`fabriciomelo-beep/triade-digital`, branch `dev`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev), três commits à frente do repositório original. O original `nettopb/triade-digital` permanece no planejamento; o fork não tem Pull Requests.
+- A aplicação e esta documentação estão no fork público [`fabriciomelo-beep/triade-digital`, branch `dev`](https://github.com/fabriciomelo-beep/triade-digital/tree/dev), à frente do repositório original. O original `nettopb/triade-digital` permanece no planejamento; o fork não tem Pull Requests.
 - Métricas do planejamento da sprint (itens planejados/concluídos, Burndown/Kanban e evidências de commits/PRs por integrante) não estão arquivadas; obter os dados reais da equipe.
 - A matriz oficial CA01–CA12 tem lacunas e desvios documentados em [testes de aceitação](../marco-3.3/testes-de-aceitacao.md); não tratar a aprovação da suíte como aceite de todos os requisitos.
 - Pipeline remoto precisa de provedor, segredos e etapa de publicação.
