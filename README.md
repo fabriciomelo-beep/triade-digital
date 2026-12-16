@@ -1,8 +1,10 @@
 # Tríade Digital
 
-Portal web acadêmico para apoiar o acompanhamento escolar, reunindo diário de classe, frequência, alertas, comunicados e comunicação institucional.
+## Projeto 10 — Plataforma Unificada de Acompanhamento Escolar
 
-## Visão geral
+Portal acadêmico para apoiar o acompanhamento escolar. A aplicação reúne diário de classe, frequência, alertas, comunicados, comunicação institucional e informações para os diferentes perfis da comunidade escolar.
+
+## Objetivo e escopo
 
 O sistema oferece:
 
@@ -12,23 +14,34 @@ O sistema oferece:
 - alertas de acompanhamento baseados nas três datas mais recentes com chamada registrada;
 - comunicados segmentados com confirmação de leitura;
 - diário de conteúdos, notas e ocorrências;
-- chat institucional, fórum de estudos e área da família;
-- indicadores regionais e documentos escolares em PDF.
+- chat institucional, fórum de estudos, área da família, indicadores regionais e documentos escolares em PDF.
 
-Os perfis e limites de acesso são descritos no [manual do usuário](docs/05-manuais/manual-usuario.md). O sistema é um projeto acadêmico e ainda não está publicado em produção.
+O escopo inicial também contempla autenticação, cadastros, frequência, comunicados, painel e relatórios. Notificações push e integrações externas não fazem parte do MVP inicial. Os perfis previstos incluem professor, coordenação, direção, secretaria, gestão, responsáveis e alunos; os limites aplicados estão descritos no [manual do usuário](docs/05-manuais/manual-usuario.md).
 
 ## Tecnologias
 
 - PHP 8.2+ e Laravel 12
-- MySQL 8.4 no ambiente Docker; MySQL do XAMPP no ambiente local documentado
-- Laravel Sanctum para tokens da API
-- Blade, Bootstrap 5, JavaScript e Vite
+- MySQL 8.4 no Docker e MySQL do XAMPP no ambiente local documentado
+- Laravel Sanctum, Blade, Bootstrap 5, JavaScript e Vite
 - Scribe e OpenAPI para documentação da API
 - PHPUnit, Docker e GitHub Actions
 
+## Equipe e marcos acadêmicos
+
+**Grupo:** Paulo Bezerra Netto, Fabrício Melo e Hailton.
+
+| Marco | Prazo | Entrega prevista |
+|---|---|---|
+| 1 | 02/12/2026, 19h | Backlog e Kanban, histórias com Story Points, CONTRIBUTING/GitFlow, ADR, C4 simplificado e wireframes ligados a personas e cenários. |
+| 2 | 13/01/2027, 19h | CRUD executável, migrations e seeds, documentação funcional da API e relatório Burndown/Kanban com evidências reais. |
+| 3 | 17/02/2027, 19h | Aplicação integrada, regras avançadas, pipeline automático de deploy staging/preview e relatório de testes de aceitação. |
+| 4 | 17/03/2027, 19h | URL pública em produção, pitch de 3–5 minutos, manuais e relatório individual de horas e contribuições. |
+
+O planejamento original permanece disponível em [cronograma](docs/cronograma-encontros.md), [backlog](docs/backlog-inicial.md), [Kanban do Marco 1](docs/kanban-marco-1.md), [histórias e sprints](docs/historias-usuario-sprints.md), [requisitos](docs/requisitos-iniciais.md), [ADR](docs/ADR-001-arquitetura.md) e [CONTRIBUTING](CONTRIBUTING.md).
+
 ## Executar localmente
 
-Requisitos: PHP 8.2+, Composer 2, Node.js 22, npm e MySQL. O guia detalhado está em [docs/05-manuais/manual-instalacao.md](docs/05-manuais/manual-instalacao.md).
+Requisitos: PHP 8.2+, Composer 2, Node.js 22, npm e MySQL. O passo a passo está no [manual de instalação](docs/05-manuais/manual-instalacao.md).
 
 No PowerShell, na pasta do projeto:
 
@@ -48,7 +61,7 @@ npm run build
 php artisan serve --host=127.0.0.1 --port=8000
 ```
 
-A aplicação fica em `http://127.0.0.1:8000`. As contas de demonstração e o seeder opcional com dados sintéticos estão descritos no [manual do usuário](docs/05-manuais/manual-usuario.md). Não use credenciais de demonstração em ambientes compartilhados ou em produção.
+A aplicação fica em `http://127.0.0.1:8000`. Contas de demonstração e dados sintéticos estão descritos no [manual do usuário](docs/05-manuais/manual-usuario.md). Não use credenciais de demonstração nem dados reais de estudantes em ambientes compartilhados ou em produção.
 
 ## Testes e documentação da API
 
@@ -60,18 +73,17 @@ npm run build
 
 Com a aplicação em execução, a documentação interativa fica em `/docs` e a especificação OpenAPI em `/docs.openapi`.
 
-## Documentação do projeto
+## Documentação
 
 - [Índice e situação dos marcos](docs/04-marcos/README.md)
-- [Manual de instalação](docs/05-manuais/manual-instalacao.md)
-- [Manual do usuário](docs/05-manuais/manual-usuario.md)
+- [Manual de instalação](docs/05-manuais/manual-instalacao.md) e [manual do usuário](docs/05-manuais/manual-usuario.md)
 - [Diagramas](docs/02-diagramas/)
 - [Prompt de protótipo Figma](docs/06-figma/prompt-prototipo.md)
 
 ## Estado da entrega
 
-Em 16/12/2026, a aplicação local passou em 66 testes (611 assertions), a seleção de testes de aceitação em 9 testes (60 assertions), os testes de API em 13 testes (75 assertions) e o build de produção do Vite. Esses resultados verificam o workspace local, não uma publicação em produção.
+Em 16/12/2026, a aplicação local passou em 66 testes (611 assertions), incluindo 13 testes de API (75 assertions) e 9 testes de aceitação (60 assertions); o build de produção do Vite também foi concluído. Esses resultados verificam o workspace local, não uma publicação em produção.
 
-**Divergência de publicação:** a branch `dev` do repositório informado foi conferida em 16/12/2026 no commit `547c208d88d94c5fe6fe413c957cc18d86f5f551`. Ela ainda contém documentos de planejamento do Marco 1; não inclui esta aplicação, `docs/04-marcos` ou workflows do GitHub Actions. A branch também não apresenta Pull Requests. A aplicação e os documentos locais precisam ser publicados no repositório antes de serem considerados evidência remota de entrega.
+A branch local `dev` preserva o histórico de 71 commits do fork, sincronizado com `upstream/dev` no commit `547c208d88d94c5fe6fe413c957cc18d86f5f551`; os artefatos de planejamento originais foram mantidos. O workflow [CI](.github/workflows/ci.yml) valida PHP 8.2, testes, documentação da API e builds. Uma execução verde de CI comprova testes e builds, não deploy.
 
 Continuam pendentes a configuração de deploy staging/preview e produção, a URL pública operacional, a gravação e publicação do pitch de 3–5 minutos e os registros reais de horas/contribuições individuais. O índice de [docs/04-marcos](docs/04-marcos/README.md) separa evidências verificadas de itens que dependem da equipe.

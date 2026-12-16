@@ -40,7 +40,9 @@ jobs:
           php artisan key:generate
 
       - name: Generate API documentation
-        run: php artisan scribe:generate --force --no-upgrade-check --no-interaction
+        run: |
+          php artisan scribe:generate --force --no-upgrade-check --no-interaction
+          git restore --source=HEAD --worktree -- resources/views/scribe/index.blade.php public/vendor/scribe
 
       - name: Install JavaScript dependencies
         run: npm ci
