@@ -33,7 +33,7 @@ Aplicação local: `http://localhost:8080`. As migrations são executadas explic
 
 ## 2. Integração contínua configurada
 
-O workflow [`.github/workflows/ci.yml`](../../../.github/workflows/ci.yml) está publicado na branch `dev` do fork e é acionado por `push` e `pull_request`. A [execução GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065), no commit [`3ee93dc`](https://github.com/fabriciomelo-beep/triade-digital/commit/3ee93dc4e5a66d77b9fc13081ab84db1f478c3cf), terminou com sucesso e executou:
+O workflow [`.github/workflows/ci.yml`](../../../.github/workflows/ci.yml) está publicado na branch `dev` do fork e é acionado por `push` e `pull_request`. A [execução GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) terminou com sucesso e executou:
 
 1. Configuração de PHP 8.2, SQLite e Node.js 22.
 2. Instalação de dependências PHP e JavaScript.
@@ -44,7 +44,7 @@ O workflow [`.github/workflows/ci.yml`](../../../.github/workflows/ci.yml) está
 
 Os testes usam SQLite em memória e não dependem das credenciais do MySQL local. O workflow valida integração e build da imagem, mas não publica a imagem, não executa migrations nem faz deploy remoto. O repositório original [`nettopb/triade-digital`](https://github.com/nettopb/triade-digital) permanece sem esse workflow; a execução verde refere-se somente ao fork `fabriciomelo-beep/triade-digital`.
 
-A primeira execução (#1) falhou no build Docker porque o arquivo de configuração do Scribe referenciava um pacote instalado somente em desenvolvimento. A configuração foi corrigida no commit `3ee93dc`; a execução #2 acima passou em todas as etapas.
+A primeira execução (#1) falhou no build Docker porque o arquivo de configuração do Scribe referenciava um pacote instalado somente em desenvolvimento. A configuração foi corrigida na revisão seguinte; a execução #2 acima passou em todas as etapas.
 
 ## 3. Lacuna em relação ao entregável “pipeline de deploy”
 

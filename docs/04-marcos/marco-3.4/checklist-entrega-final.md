@@ -43,3 +43,7 @@
 O código está publicado no fork e o CI remoto passou, mas a execução não publica em nuvem. O repositório original continua sem a aplicação local. Não há provedor, ambiente, segredos de deploy ou URL de produção configurados; publicação e validação de produção permanecem pendentes.
 
 Os campos externos dependem de decisões e dados reais da equipe; não foram preenchidos com valores fictícios.
+
+## Revisão de segurança do repositório
+
+Em 16/12/2026, foi revisado o conteúdo versionado, as configurações de exemplo e os PDFs da entrega. Arquivos locais de ambiente e logs não são versionados; exemplos usam valores vazios ou demonstrativos; os seeders de demonstração só podem ser executados em ambientes local e de testes. As regras de exclusão também cobrem chaves privadas e dumps/backups de banco. O histórico de autoria foi preservado.

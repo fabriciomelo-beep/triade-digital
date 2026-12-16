@@ -22,6 +22,16 @@
 /.vscode
 /.zed
 *.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.sql
+*.sql.gz
+*.dump
+*.dump.gz
+*.bak
+*.backup
 .DS_Store
 Homestead.json
 Homestead.yaml

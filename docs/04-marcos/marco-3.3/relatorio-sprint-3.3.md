@@ -54,7 +54,7 @@ Os resultados podem ser repetidos com os comandos indicados em [testes de aceita
 
 ### Evidência remota de integração contínua
 
-A execução [GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065), no commit [`3ee93dc`](https://github.com/fabriciomelo-beep/triade-digital/commit/3ee93dc4e5a66d77b9fc13081ab84db1f478c3cf) da branch `dev` do fork, terminou com sucesso. Os passos de testes, build Vite e build da imagem Docker passaram. Esta é evidência de **CI e build**, não de publicação ou deploy em staging/produção.
+A execução [GitHub Actions CI #2](https://github.com/fabriciomelo-beep/triade-digital/actions/runs/49864599065) da branch `dev` do fork terminou com sucesso. Os passos de testes, build Vite e build da imagem Docker passaram. Esta é evidência de **CI e build**, não de publicação ou deploy em staging/produção.
 
 ## 6. Divergências frente aos critérios oficiais
 
