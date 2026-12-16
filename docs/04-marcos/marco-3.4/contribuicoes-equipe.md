@@ -1,0 +1,84 @@
+# Marco 3.4 — relatório individual de atividades extensionistas
+
+**Status:** formulário-base para validação individual; não é um relatório finalizado. Complete os campos pendentes com registros confirmados pelos integrantes e pela instituição. Não estime horas nem atribua trabalho a outra pessoa sem validação.
+
+O grupo informado no [planejamento oficial](https://github.com/nettopb/triade-digital/blob/dev/README.md) é **Paulo Bezerra Netto, Fabrício Melo e Hailton**. Os nomes que constavam na versão anterior não correspondiam ao grupo publicado e foram corrigidos. A conta `nettopb` aparece como autora dos 71 commits retornados no branch em 16/12/2026, mas isso não permite atribuir esses commits a uma pessoa específica nem comprovar as atividades dos três integrantes; não há Pull Requests no repositório consultado.
+
+## Dados gerais
+
+| Campo | Preencher |
+|---|---|
+| Projeto | Tríade Digital |
+| Curso / componente curricular | [PREENCHER] |
+| Instituição | [PREENCHER] |
+| Período das atividades | [DATA INICIAL] a [DATA FINAL] |
+| Professor(a) orientador(a) | [PREENCHER] |
+| Responsável pela consolidação do relatório | [PREENCHER] |
+
+## Registro individual
+
+Preencha uma cópia desta ficha para cada integrante.
+
+### Integrante: Paulo Bezerra Netto
+
+| Campo | Registro |
+|---|---|
+| Nome completo | [PREENCHER] |
+| Curso / matrícula | [PREENCHER] |
+| Período das atividades | [PREENCHER] |
+| Horas realizadas (total) | [PREENCHER] |
+| Atividades e contribuições efetivamente realizadas | [DESCREVER COM DATAS OU PERÍODOS] |
+| Entregáveis associados | [ARQUIVOS, TELAS, MIGRATIONS, TESTES OU OUTROS] |
+| Evidências | [LINKS DE COMMITS, PRs, KANBAN, TESTES OU REGISTROS] |
+| Aprendizados / reflexão individual | [PREENCHER] |
+| Assinatura e data | [PREENCHER CONFORME ORIENTAÇÃO DA INSTITUIÇÃO] |
+
+### Integrante: Fabrício Melo
+
+| Campo | Registro |
+|---|---|
+| Nome completo | [PREENCHER] |
+| Curso / matrícula | [PREENCHER] |
+| Período das atividades | [PREENCHER] |
+| Horas realizadas (total) | [PREENCHER] |
+| Atividades e contribuições efetivamente realizadas | [DESCREVER COM DATAS OU PERÍODOS] |
+| Entregáveis associados | [ARQUIVOS, TELAS, MIGRATIONS, TESTES OU OUTROS] |
+| Evidências | [LINKS DE COMMITS, PRs, KANBAN, TESTES OU REGISTROS] |
+| Aprendizados / reflexão individual | [PREENCHER] |
+| Assinatura e data | [PREENCHER CONFORME ORIENTAÇÃO DA INSTITUIÇÃO] |
+
+### Integrante: Hailton
+
+| Campo | Registro |
+|---|---|
+| Nome completo | [PREENCHER] |
+| Curso / matrícula | [PREENCHER] |
+| Período das atividades | [PREENCHER] |
+| Horas realizadas (total) | [PREENCHER] |
+| Atividades e contribuições efetivamente realizadas | [DESCREVER COM DATAS OU PERÍODOS] |
+| Entregáveis associados | [ARQUIVOS, TELAS, MIGRATIONS, TESTES OU OUTROS] |
+| Evidências | [LINKS DE COMMITS, PRs, KANBAN, TESTES OU REGISTROS] |
+| Aprendizados / reflexão individual | [PREENCHER] |
+| Assinatura e data | [PREENCHER CONFORME ORIENTAÇÃO DA INSTITUIÇÃO] |
+
+## Consolidação de horas
+
+| Integrante | Horas individuais confirmadas |
+|---|---:|
+| Paulo Bezerra Netto | [PREENCHER] |
+| Fabrício Melo | [PREENCHER] |
+| Hailton | [PREENCHER] |
+| **Total da equipe** | **[SOMAR APÓS VALIDAR OS REGISTROS]** |
+
+### Evidências coletivas
+
+- Repositório / URL: [PREENCHER]
+- Kanban / planejamento: [PREENCHER]
+- Pull Requests / commits: [PREENCHER]
+- Registros de testes: [PREENCHER]
+- Apresentação / atividade com o público: [PREENCHER]
+- Aprovação do(a) orientador(a): [PREENCHER]
+
+## Conferência antes do envio
+
+Confirme com a instituição se existe formulário oficial, critério de contabilização de horas ou exigência de assinatura adicional. Não envie este modelo com campos pendentes; valide os registros individuais e a soma total com cada integrante.
